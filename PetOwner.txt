@@ -1,0 +1,14 @@
+class PetOwner {
+    String ownerName;
+    Animal pet;
+
+    public PetOwner(String ownerName, Animal pet) {
+        this.ownerName = ownerName;
+        this.pet = pet;
+    }
+
+    public void interactWithPet() {
+        System.out.print(ownerName + " interacts with their pet, " + pet.name + ": ");
+        pet.makeSound();
+    }
+}

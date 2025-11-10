@@ -1,0 +1,28 @@
+public class Main {
+    public static void main(String[] args) {
+        Animal myDog = new Dog("Cupcake");
+        Animal myCat = new Cat("Salem");
+
+        myDog.makeSound();
+        myCat.makeSound();
+
+        System.out.println();
+
+        PetOwner john = new PetOwner("Mark", myDog);
+        PetOwner jane = new PetOwner("Marina", myCat);
+
+        john.interactWithPet();
+        jane.interactWithPet();
+
+        System.out.println();
+
+        Animal[] pets = new Animal[3];
+        pets[0] = new Dog("Buster");
+        pets[1] = new Cat("Jerry");
+        pets[2] = new Dog("Pearl");
+
+        for (Animal pet : pets) {
+            pet.makeSound();
+        }
+    }
+}
